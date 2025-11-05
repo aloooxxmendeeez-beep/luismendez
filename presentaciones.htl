@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Personal</title>
+    <link rel="stylesheet" href="estil.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>Mi Presentación Personal</h1>
+        </header>
+
+        <!-- Menú de navegación -->
+        <nav id="intro" class="seccion gris">
+            <ul class="lista-enlaces">
+                <li class="menu"><a href="index.html">Inicio</a></li>
+                <li class="menu"><a href="intereses.html">Intereses</a></li>
+                <li class="menu"><a href="galeria.html">Galería</a></li>
+                <li class="menu"><a href="contexto.html">Contexto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="content presentacion">
+            <section class="section orange">
+                <h2>¿Quién soy?</h2>
+                <div class="perfil">
+                    <img src="imagenes/perfil.jpg" alt="Foto de perfil">
+                    <p>
+                        ¡Hola! Soy <strong>Luis Méndez</strong>, un estudiante apasionado por la tecnología, el arte y el aprendizaje constante.  
+                        Me gusta explorar nuevas ideas, programar y mejorar mis habilidades cada día.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section green">
+                <h2>Mis objetivos</h2>
+                <p>
+                    Mi meta es desarrollarme profesionalmente en el área de la programación y diseño web, 
+                    combinando creatividad con lógica para crear experiencias digitales útiles y atractivas.
+                </p>
+                <ul>
+                    <li>Mejorar mis conocimientos en HTML, CSS y JavaScript.</li>
+                    <li>Aprender frameworks modernos como React o Vue.</li>
+                    <li>Contribuir a proyectos de código abierto.</li>
+                    <li>Ayudar a otros a aprender programación.</li>
+                </ul>
+            </section>
+
+            <section class="section azul">
+                <h2>Frase que me inspira</h2>
+                <blockquote>
+                    “El único modo de hacer un gran trabajo es amar lo que haces.”  
+                    <span>– Steve Jobs</span>
+                </blockquote>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Elaborado por: Luis Méndez</p>
+            <a href="index.html">Volver al inicio</a>
+        </footer>
+
+    </div>
+
+</body>
+</html>

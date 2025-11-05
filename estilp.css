@@ -1,0 +1,44 @@
+.presentacion {
+    background-color: #fafafa;
+    padding: 30px;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.perfil img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2196F3;
+}
+
+.perfil p {
+    flex: 1;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.azul {
+    background-color: #bbdefb;
+    text-align: center;
+    padding: 30px;
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 1.3em;
+    color: #333;
+}
+
+blockquote span {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #1976d2;
+}

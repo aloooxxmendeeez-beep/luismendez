@@ -1,0 +1,43 @@
+.intereses {
+    padding: 30px;
+    background-color: #a11919;
+}
+
+.intereses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.interes {
+    background-color: #2a066d;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.interes:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.interes img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.interes h3 {
+    color: #2196F3;
+    margin-bottom: 8px;
+}
+
+.interes p {
+    font-size: 0.95em;
+    color: #444;
+}
